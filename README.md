@@ -14,7 +14,7 @@ Developed individually under **Wameedh Scientific Club**.
 
 | Python Implementation | C++ Implementation |
 |---|---|
-| ![Python Dashboard](python_dashboard.pdf) | ![C++ Dashboard](Cpp_dashboard.pdf) |
+| ![Python Dashboard](docs/python_dashboard.pdf) | ![C++ Dashboard](docs/Cpp_dashboard.pdf) |
 
 ## ✨ Features
 
