@@ -32,7 +32,7 @@ Developed individually under **Wameedh Scientific Club**.
 | Component | Description |
 |---|---|
 | AD8232 ECG Sensor | ECG signal acquisition module |
-| Arduino Uno R3 | Microcontroller for signal acquisition |
+| Arduino Uno R3 | ATmega328P Microcontroller for signal acquisition |
 | 3 Electrodes | ECG signal measurement |
 | USB Cable | Serial communication between Arduino and PC |
 
