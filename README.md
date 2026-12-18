@@ -176,8 +176,8 @@ ECG-Monitoring-Dashboard/
 │   └── CMakeLists.txt
 │
 ├── docs/
-│   ├── python_dashboard.jpg
-│   └── cpp_dashboard.jpg
+│   ├── python_dashboard.pdf
+│   └── cpp_dashboard.pdf
 │
 ├── LICENSE
 └── README.md
